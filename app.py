@@ -29,6 +29,15 @@ if hasattr(app, 'json'):
 
 console = Console()
 
+
+@app.after_request
+def add_cors(resp):
+    resp.headers["Access-Control-Allow-Origin"] = "*"
+    resp.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
+    resp.headers["Access-Control-Allow-Headers"] = "Content-Type"
+    return resp
+
+
 # Developer & Owner Information
 DEVELOPER_NAME = "@Jahid_x_Empire [JXE]"
 
