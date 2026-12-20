@@ -39,7 +39,7 @@ def add_cors(resp):
 
 
 # Developer & Owner Information
-DEVELOPER_NAME = "@Jahid_x_Empire [JXE]"
+DEVELOPER_NAME = "ALONE CHEATS"
 
 GARENA_ANTIHACK_URL = "https://ff.garena.com/api/antihack/check_banned"
 BAN_CHECK_API_URL = os.getenv("BAN_CHECK_API_URL", "").strip()
